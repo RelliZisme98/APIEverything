@@ -358,7 +358,7 @@ export function renderTaxCalc(containerId = 'taxCalcContent') {
           <div class="tax-result-val" style="color:#34d399; font-size:24px;">${fmt(r.net)}</div>
         </div>
         <div class="tax-result-card" style="border-color:rgba(248,113,113,0.3);">
-          <div class="tax-result-label">Bảo hiểm cá nhân đóng (9.5%)</div>
+          <div class="tax-result-label">Bảo hiểm cá nhân đóng (10.5%)</div>
           <div class="tax-result-val" style="color:#f87171;">${fmt(r.totalIns)}</div>
           <div style="font-size:10px; color:var(--text-muted); margin-top:4px; line-height:1.4;">
             BHXH (8%): ${fmt(r.bhxh)}<br/>

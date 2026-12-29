@@ -296,3 +296,12 @@ wrangler deploy
 - **Lỗi kết nối Supabase (`500` hoặc `1016`)**: Kiểm tra `SUPABASE_URL` trong [wrangler.toml](file:///home/ledai03/APIEverything/wrangler.toml) xem project Supabase có đang bị pause hoặc sai URL không. Riêng phần **IQ / EQ / MBTI** sẽ tự động chuyển sang bộ đề dự phòng trong [questions-fallback.js](file:///home/ledai03/APIEverything/questions-fallback.js).
 - **Tính năng AI không phản hồi ở Local**: Đảm bảo đã chạy `wrangler login` và bật `[ai] binding = "AI"` trong `wrangler.toml` (Workers AI thực thi trên hạ tầng Cloudflare ngay cả khi chạy `wrangler dev`).
 - **Trang báo cũ hoặc chưa nhận code mới**: Trình duyệt có thể cache file JS/CSS tĩnh; hãy mở DevTools bật *Disable cache* hoặc Hard Reload (`Ctrl + Shift + R`).
+
+---
+
+## AI Agent Skills (`SKILL.md`)
+
+Các workflow của **APIEverything** cũng được đóng gói miễn phí theo chuẩn mở `SKILL.md` để dùng trực tiếp trong **Claude Code, Cursor, Codex, Gemini CLI** (cũng đã phát hành trên [Agensi.io](https://www.agensi.io)):
+
+- **[vietnam-pit-calculator](skills/vietnam-pit-calculator/SKILL.md)** ([Agensi](https://www.agensi.io/skills/vietnam-pit-calculator)) — Tính thuế TNCN & BHXH Việt Nam 2026 (`Gross ↔ Net`, biểu thuế 5 bậc, tách lương đóng bảo hiểm, giảm trừ bản thân/NPT/Y tế & Giáo dục, chi phí DN 21.5%).
+- **[vietnam-cv-reviewer](skills/vietnam-cv-reviewer/SKILL.md)** ([Agensi](https://www.agensi.io/skills/vietnam-cv-reviewer)) — Review CV tiếng Việt, chấm điểm ATS (100 điểm), so khớp JD, gợi ý viết lại `Before → After`, câu hỏi phỏng vấn và viết Cover Letter tiếng Việt.
