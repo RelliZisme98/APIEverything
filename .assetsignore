@@ -3,5 +3,6 @@
 .wrangler/
 node_modules/
 cloudflare-worker/
+skills/
 *.log
 *.map
